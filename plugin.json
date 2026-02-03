@@ -1,0 +1,18 @@
+{
+    "id": "kube-context-namespace",
+    "name": "Kube Context & Namespace",
+    "description": "Display and switch Kubernetes context and namespace using kubectl.",
+    "version": "1.2.0",
+    "author": "Rahul Mysore",
+    "type": "widget",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "component": "./KubeWidget.qml",
+    "icon": "hub",
+    "settings": "./KubeSettings.qml",
+    "permissions": [
+        "settings_read",
+        "settings_write"
+    ]
+}
